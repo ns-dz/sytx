@@ -1,0 +1,7 @@
+{
+  "name": "\\Sytx Inventory",
+  "description": "Professional Inventory Management System with AI Insights 0",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
